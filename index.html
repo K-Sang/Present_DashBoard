@@ -276,7 +276,7 @@
 
   <!-- IMAGE (optional) -->
   <div class="container" id="image">
-    <img src="images/4minute.png" alt="Slide ảnh" />
+    <img src="images/fd93aed4-9a07-482e-b4c2-21450a950363.jpg" alt="Slide ảnh" />
   </div>
 
   <!-- VIDEO (Google Drive) -->
@@ -301,7 +301,7 @@
         <label><input type="checkbox" data-screen="looker2" checked /> Looker Andon 2</label>
         <label><input type="checkbox" data-screen="looker1" checked /> Looker 1</label>
         <label><input type="checkbox" data-screen="weblink" checked /> WebLink</label>
-        <label><input type="checkbox" data-screen="image" /> Image</label>
+        <label><input type="checkbox" data-screen="image" checked /> Image</label>
         <label><input type="checkbox" data-screen="video" checked /> Google Drive Video</label>
       </div>
     </div>
@@ -310,7 +310,7 @@
   </div>
 
   <script>
-    const SHOW_IMAGE = false;
+    const SHOW_IMAGE = true;
     /* ===== CONFIG - chỉnh thời gian bằng giây ===== */
 
     // Kích thước và cách fit dùng chung cho Looker Andon và Looker Andon 2.
@@ -320,7 +320,7 @@
     const LOOKER_DURATION_SEC = 90; // Looker 1
     const ANDON_2_DURATION_SEC = 300; // Looker Andon 2: 4 phút
     const WEBLINK_DURATION_SEC = 180;
-    const IMAGE_DURATION_SEC = 240;
+    const IMAGE_DURATION_SEC = 600; // 10 phút
     // Thời gian tính từ lúc yêu cầu tải iframe, có bao gồm thời gian tải Drive.
     const VIDEO_LIMIT_SEC = 273;       // Thời lượng mỗi lượt; chỉnh khi thay video
     const VIDEO_LOOP_ENABLED = false; // true: bật lặp; false: chỉ phát một lượt
@@ -333,7 +333,7 @@
 
     const WEBLINK_URL = "https://appdvn31.ap.averydennison.net:8443/ailidevoverall/device/overall";
     const WEBLINK_DEFAULT_ZOOM = 0.9;
-    const PERSIST_WEBLINK_STATE = false;
+    const PERSIST_WEBLINK_STATE = true;
 
     const AUTOPLAY_DEFAULT = true;
     const CTRL_AUTOHIDE_SEC = 2.5;
